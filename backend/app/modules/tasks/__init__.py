@@ -1,0 +1,1 @@
+"""Daily tasks domain module."""
